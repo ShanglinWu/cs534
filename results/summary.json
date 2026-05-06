@@ -1,0 +1,333 @@
+{
+  "config": {
+    "hp_pool_n": 2000,
+    "w2_pool_n": 1000,
+    "train_n": 400,
+    "test_n": 150,
+    "seed": 42,
+    "actions": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      10
+    ],
+    "oracle": "em_solvable_filtered",
+    "features": "bm25_27+sent_emb_384"
+  },
+  "timing": {
+    "total_seconds": 1629.2,
+    "generation_seconds": 1159.9
+  },
+  "hotpotqa": {
+    "test_metrics": {
+      "noret": {
+        "em": 0.013333333333333334,
+        "avg_k": 0.0,
+        "avg_prompt_tokens": 161.81333333333333
+      },
+      "fixed_k1": {
+        "em": 0.0,
+        "avg_k": 1.0,
+        "avg_prompt_tokens": 277.26666666666665
+      },
+      "fixed_k3": {
+        "em": 0.14666666666666667,
+        "avg_k": 3.0,
+        "avg_prompt_tokens": 524.2266666666667
+      },
+      "fixed_k5": {
+        "em": 0.21333333333333335,
+        "avg_k": 5.0,
+        "avg_prompt_tokens": 766.66
+      },
+      "fixed_k7": {
+        "em": 0.26666666666666666,
+        "avg_k": 7.0,
+        "avg_prompt_tokens": 1012.76
+      },
+      "fixed_k10": {
+        "em": 0.36666666666666664,
+        "avg_k": 10.0,
+        "avg_prompt_tokens": 1372.74
+      },
+      "oracle": {
+        "em": 0.38666666666666666,
+        "avg_k": 2.1666666666666665,
+        "avg_prompt_tokens": 422.1666666666667
+      },
+      "dynamic_policy": {
+        "em": 0.22666666666666666,
+        "avg_k": 4.96,
+        "avg_prompt_tokens": 767.3533333333334
+      }
+    },
+    "clf_test": {
+      "logreg": {
+        "em": 0.22,
+        "avg_k": 5.766666666666667,
+        "avg_prompt_tokens": 864.2666666666667
+      },
+      "random_forest": {
+        "em": 0.17333333333333334,
+        "avg_k": 4.1066666666666665,
+        "avg_prompt_tokens": 659.1266666666667
+      },
+      "extra_trees": {
+        "em": 0.17333333333333334,
+        "avg_k": 4.173333333333333,
+        "avg_prompt_tokens": 665.0266666666666
+      },
+      "gbdt": {
+        "em": 0.20666666666666667,
+        "avg_k": 4.926666666666667,
+        "avg_prompt_tokens": 762.4133333333333
+      },
+      "mlp": {
+        "em": 0.16,
+        "avg_k": 4.58,
+        "avg_prompt_tokens": 714.56
+      },
+      "xgboost": {
+        "em": 0.22666666666666666,
+        "avg_k": 4.96,
+        "avg_prompt_tokens": 767.3533333333334
+      },
+      "lightgbm": {
+        "em": 0.21333333333333335,
+        "avg_k": 4.8933333333333335,
+        "avg_prompt_tokens": 752.34
+      },
+      "two_stage_xgb": {
+        "em": 0.20666666666666667,
+        "avg_k": 4.866666666666666,
+        "avg_prompt_tokens": 752.2066666666667
+      }
+    },
+    "best_classifier": "xgboost",
+    "oracle_dist": {
+      "0": 1,
+      "1": 1,
+      "3": 133,
+      "5": 105,
+      "7": 100,
+      "10": 60
+    },
+    "actual_train_n": 400,
+    "clf_val_results": [
+      {
+        "name": "logreg",
+        "val_acc": 0.1,
+        "val_em": 0.22,
+        "val_avg_k": 5.766666666666667
+      },
+      {
+        "name": "random_forest",
+        "val_acc": 0.12,
+        "val_em": 0.17333333333333334,
+        "val_avg_k": 4.1066666666666665
+      },
+      {
+        "name": "extra_trees",
+        "val_acc": 0.14666666666666667,
+        "val_em": 0.17333333333333334,
+        "val_avg_k": 4.173333333333333
+      },
+      {
+        "name": "gbdt",
+        "val_acc": 0.12,
+        "val_em": 0.20666666666666667,
+        "val_avg_k": 4.926666666666667
+      },
+      {
+        "name": "mlp",
+        "val_acc": 0.2,
+        "val_em": 0.16,
+        "val_avg_k": 4.58
+      },
+      {
+        "name": "xgboost",
+        "val_acc": 0.17333333333333334,
+        "val_em": 0.22666666666666666,
+        "val_avg_k": 4.96
+      },
+      {
+        "name": "lightgbm",
+        "val_acc": 0.16666666666666666,
+        "val_em": 0.21333333333333335,
+        "val_avg_k": 4.8933333333333335
+      },
+      {
+        "name": "two_stage_xgb",
+        "val_acc": 0.11333333333333333,
+        "val_em": 0.20666666666666667,
+        "val_avg_k": 4.866666666666666
+      }
+    ]
+  },
+  "2wikimultihop": {
+    "test_metrics": {
+      "noret": {
+        "em": 0.006666666666666667,
+        "avg_k": 0.0,
+        "avg_prompt_tokens": 156.08666666666667
+      },
+      "fixed_k1": {
+        "em": 0.006666666666666667,
+        "avg_k": 1.0,
+        "avg_prompt_tokens": 260.1066666666667
+      },
+      "fixed_k3": {
+        "em": 0.12666666666666668,
+        "avg_k": 3.0,
+        "avg_prompt_tokens": 460.06
+      },
+      "fixed_k5": {
+        "em": 0.2,
+        "avg_k": 5.0,
+        "avg_prompt_tokens": 642.2733333333333
+      },
+      "fixed_k7": {
+        "em": 0.2,
+        "avg_k": 7.0,
+        "avg_prompt_tokens": 797.4466666666667
+      },
+      "fixed_k10": {
+        "em": 0.23333333333333334,
+        "avg_k": 10.0,
+        "avg_prompt_tokens": 1006.5133333333333
+      },
+      "oracle": {
+        "em": 0.32,
+        "avg_k": 1.5933333333333333,
+        "avg_prompt_tokens": 301.56
+      },
+      "dynamic_policy": {
+        "em": 0.2,
+        "avg_k": 4.713333333333333,
+        "avg_prompt_tokens": 605.48
+      }
+    },
+    "clf_test": {
+      "logreg": {
+        "em": 0.18,
+        "avg_k": 6.046666666666667,
+        "avg_prompt_tokens": 719.4933333333333
+      },
+      "random_forest": {
+        "em": 0.16666666666666666,
+        "avg_k": 4.166666666666667,
+        "avg_prompt_tokens": 561.7466666666667
+      },
+      "extra_trees": {
+        "em": 0.19333333333333333,
+        "avg_k": 4.386666666666667,
+        "avg_prompt_tokens": 584.1333333333333
+      },
+      "gbdt": {
+        "em": 0.18,
+        "avg_k": 4.746666666666667,
+        "avg_prompt_tokens": 611.7866666666666
+      },
+      "mlp": {
+        "em": 0.16666666666666666,
+        "avg_k": 4.56,
+        "avg_prompt_tokens": 603.4066666666666
+      },
+      "xgboost": {
+        "em": 0.16666666666666666,
+        "avg_k": 4.4,
+        "avg_prompt_tokens": 581.3733333333333
+      },
+      "lightgbm": {
+        "em": 0.18,
+        "avg_k": 4.653333333333333,
+        "avg_prompt_tokens": 603.8333333333334
+      },
+      "two_stage_xgb": {
+        "em": 0.2,
+        "avg_k": 4.713333333333333,
+        "avg_prompt_tokens": 605.48
+      }
+    },
+    "best_classifier": "two_stage_xgb",
+    "oracle_dist": {
+      "0": 1,
+      "1": 1,
+      "3": 93,
+      "5": 107,
+      "7": 30,
+      "10": 38
+    },
+    "actual_train_n": 270,
+    "clf_val_results": [
+      {
+        "name": "logreg",
+        "val_acc": 0.08666666666666667,
+        "val_em": 0.18,
+        "val_avg_k": 6.046666666666667
+      },
+      {
+        "name": "random_forest",
+        "val_acc": 0.12666666666666668,
+        "val_em": 0.16666666666666666,
+        "val_avg_k": 4.166666666666667
+      },
+      {
+        "name": "extra_trees",
+        "val_acc": 0.15333333333333332,
+        "val_em": 0.19333333333333333,
+        "val_avg_k": 4.386666666666667
+      },
+      {
+        "name": "gbdt",
+        "val_acc": 0.14,
+        "val_em": 0.18,
+        "val_avg_k": 4.746666666666667
+      },
+      {
+        "name": "mlp",
+        "val_acc": 0.1,
+        "val_em": 0.16666666666666666,
+        "val_avg_k": 4.56
+      },
+      {
+        "name": "xgboost",
+        "val_acc": 0.12666666666666668,
+        "val_em": 0.16666666666666666,
+        "val_avg_k": 4.4
+      },
+      {
+        "name": "lightgbm",
+        "val_acc": 0.14,
+        "val_em": 0.18,
+        "val_avg_k": 4.653333333333333
+      },
+      {
+        "name": "two_stage_xgb",
+        "val_acc": 0.16666666666666666,
+        "val_em": 0.2,
+        "val_avg_k": 4.713333333333333
+      }
+    ]
+  },
+  "paper_baselines": {
+    "hotpotqa": {
+      "LLaMA2-7B Vanilla RAG": 0.166,
+      "LLaMA2-7B+Reranker": 0.189,
+      "LLaMA2-7B+SFT": 0.271,
+      "Self-RAG (LLaMA2-7B)": 0.232,
+      "Smart-RAG (LLaMA2-7B)": 0.234,
+      "DynamicRAG (LLaMA2-7B)": 0.294
+    },
+    "2wikimultihop": {
+      "LLaMA2-7B Vanilla RAG": 0.179,
+      "LLaMA2-7B+Reranker": 0.183,
+      "LLaMA2-7B+SFT": 0.189,
+      "Self-RAG (LLaMA2-7B)": 0.227,
+      "Smart-RAG (LLaMA2-7B)": 0.22,
+      "DynamicRAG (LLaMA2-7B)": 0.231
+    }
+  }
+}
